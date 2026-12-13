@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="212" viewBox="0 0 860 212" fill="none">
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+    .trace-pulse {
+      stroke-dasharray: 28 140;
+      animation: pulseMove 4s linear infinite;
+    }
+    .dot-pulse {
+      animation: blinkDot 2.2s ease-in-out infinite;
+    }
+    @keyframes pulseMove {
+      from { stroke-dashoffset: 168; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.25; }
+    }
+  </style>
+
+  <!-- Main PCB Matrix Frame -->
+  <rect x="1" y="1" width="858" height="210" rx="14" fill="#050505" stroke="#242424" stroke-width="1.2"/>
+
+  <!-- Top Header -->
+  <text x="24" y="29" class="mono" font-size="10.5" letter-spacing="2" fill="#B5B5B5">TECH MATRIX // ARCHITECTURE STACK</text>
+  <text x="836" y="29" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.6" fill="#737373">PRODUCTION READY</text>
+
+  <!-- Animated Signal Bus Line -->
+  <line x1="24" y1="45" x2="836" y2="45" stroke="#1C1C1C" stroke-width="1"/>
+  <line class="trace-pulse" x1="24" y1="45" x2="836" y2="45" stroke="#FFFFFF" stroke-width="1.3"/>
+
+  <!-- Column Dividers -->
+  <line x1="220" y1="58" x2="220" y2="194" stroke="#181818" stroke-width="1"/>
+  <line x1="434" y1="58" x2="434" y2="194" stroke="#181818" stroke-width="1"/>
+  <line x1="648" y1="58" x2="648" y2="194" stroke="#181818" stroke-width="1"/>
+
+  <!-- Col 1: Languages -->
+  <g transform="translate(22, 64)">
+    <circle class="dot-pulse" cx="4" cy="6" r="2.5" fill="#FFFFFF"/>
+    <text x="14" y="10" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">LANGUAGES</text>
+
+    <rect x="0" y="24" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="43" y="41" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">TypeScript</text>
+
+    <rect x="94" y="24" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="137" y="41" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">JavaScript</text>
+
+    <rect x="0" y="58" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="43" y="75" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Python</text>
+
+    <rect x="94" y="58" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="137" y="75" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Kotlin</text>
+
+    <rect x="0" y="92" width="180" height="26" rx="6" fill="#0A0A0A" stroke="#1F1F1F"/>
+    <text x="90" y="109" text-anchor="middle" class="mono" font-size="10" fill="#999999">Java · HTML5 · CSS3 · SQL</text>
+  </g>
+
+  <!-- Col 2: Frontend -->
+  <g transform="translate(237, 64)">
+    <circle class="dot-pulse" cx="4" cy="6" r="2.5" fill="#FFFFFF"/>
+    <text x="14" y="10" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">FRONTEND</text>
+
+    <rect x="0" y="24" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="43" y="41" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">React</text>
+
+    <rect x="94" y="24" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="137" y="41" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Next.js</text>
+
+    <rect x="0" y="58" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="43" y="75" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Tailwind</text>
+
+    <rect x="94" y="58" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="137" y="75" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Electron</text>
+
+    <rect x="0" y="92" width="180" height="26" rx="6" fill="#0A0A0A" stroke="#1F1F1F"/>
+    <text x="90" y="109" text-anchor="middle" class="mono" font-size="10" fill="#999999">Motion · Responsive UI</text>
+  </g>
+
+  <!-- Col 3: Backend & AI -->
+  <g transform="translate(451, 64)">
+    <circle class="dot-pulse" cx="4" cy="6" r="2.5" fill="#FFFFFF"/>
+    <text x="14" y="10" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">BACKEND &amp; AI</text>
+
+    <rect x="0" y="24" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="43" y="41" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Node.js</text>
+
+    <rect x="94" y="24" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="137" y="41" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">LLM Agents</text>
+
+    <rect x="0" y="58" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="43" y="75" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">MongoDB</text>
+
+    <rect x="94" y="58" width="86" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="137" y="75" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Firebase</text>
+
+    <rect x="0" y="92" width="180" height="26" rx="6" fill="#0A0A0A" stroke="#1F1F1F"/>
+    <text x="90" y="109" text-anchor="middle" class="mono" font-size="9.5" fill="#999999">n8n · REST · WebSockets</text>
+  </g>
+
+  <!-- Col 4: Tooling & Cloud -->
+  <g transform="translate(665, 64)">
+    <circle class="dot-pulse" cx="4" cy="6" r="2.5" fill="#FFFFFF"/>
+    <text x="14" y="10" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">INFRA &amp; TOOLS</text>
+
+    <rect x="0" y="24" width="83" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="41.5" y="41" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Git</text>
+
+    <rect x="91" y="24" width="83" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="132.5" y="41" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Docker</text>
+
+    <rect x="0" y="58" width="83" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="41.5" y="75" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Vercel</text>
+
+    <rect x="91" y="58" width="83" height="26" rx="6" fill="#0D0D0D" stroke="#282828"/>
+    <text x="132.5" y="75" text-anchor="middle" class="mono" font-size="11" fill="#F0F0F0">Figma</text>
+
+    <rect x="0" y="92" width="174" height="26" rx="6" fill="#0A0A0A" stroke="#1F1F1F"/>
+    <text x="87" y="109" text-anchor="middle" class="mono" font-size="10" fill="#999999">Linux · Actions · Vite</text>
+  </g>
+</svg>

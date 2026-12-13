@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="276" viewBox="0 0 860 276" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+    .dial-spin { transform-origin: 430px 104px; animation: spin 42s linear infinite; }
+    .scanner-arc { transform-origin: 430px 104px; animation: spin 6s linear infinite; }
+    .ring-fill {
+      stroke-dasharray: 308;
+      stroke-dashoffset: 259;
+      animation: drawArc 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .trend-line {
+      stroke-dasharray: 820;
+      stroke-dashoffset: 0;
+      animation: drawTrend 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .flame { animation: pulse 2.2s ease-in-out infinite; }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes drawArc {
+      from { stroke-dashoffset: 308; }
+      to   { stroke-dashoffset: 259; }
+    }
+    @keyframes drawTrend {
+      from { stroke-dashoffset: 820; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="858" height="274" rx="16" fill="#050505" stroke="#242424" stroke-width="1.2"/>
+
+  <!-- Header Strip -->
+  <text x="24" y="27" class="mono" font-size="10" letter-spacing="2" fill="#8A8A8A">CHRONOGRAPH // STREAK ENGINE</text>
+  <text x="836" y="27" text-anchor="end" class="mono" font-size="10" letter-spacing="1.6" fill="#D4D4D4">365D TOTAL: 1,464</text>
+
+  <!-- Left Recessed Card -->
+  <g>
+    <rect x="20" y="42" width="246" height="148" rx="12" fill="#0B0B0B" stroke="#222222" stroke-width="1"/>
+    <text x="143" y="68" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.8" fill="#8A8A8A">TOTAL CONTRIBUTIONS</text>
+    <text x="143" y="118" text-anchor="middle" class="sans" font-size="40" font-weight="900" fill="#FFFFFF">5,921</text>
+    <text x="143" y="148" text-anchor="middle" class="mono" font-size="11" fill="#B5B5B5">Sep 19, 2024 - Present</text>
+    <rect x="115" y="164" width="56" height="2" rx="1" fill="#3A3A3A"/>
+  </g>
+
+  <!-- Center Chronograph Dial -->
+  <g>
+    <g class="dial-spin">
+      <line x1="489.0" y1="104.0" x2="495.0" y2="104.0" stroke="#666666" stroke-width="1.1"/>
+      <line x1="490.1" y1="114.6" x2="494.0" y2="115.3" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="487.3" y1="124.9" x2="491.1" y2="126.2" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="481.1" y1="133.5" x2="486.3" y2="136.5" stroke="#666666" stroke-width="1.1"/>
+      <line x1="476.7" y1="143.2" x2="479.8" y2="145.8" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="469.2" y1="150.7" x2="471.8" y2="153.8" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="459.5" y1="155.1" x2="462.5" y2="160.3" stroke="#666666" stroke-width="1.1"/>
+      <line x1="450.9" y1="161.3" x2="452.2" y2="165.1" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="440.6" y1="164.1" x2="441.3" y2="168.0" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="430.0" y1="163.0" x2="430.0" y2="169.0" stroke="#666666" stroke-width="1.1"/>
+      <line x1="419.4" y1="164.1" x2="418.7" y2="168.0" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="409.1" y1="161.3" x2="407.8" y2="165.1" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="400.5" y1="155.1" x2="397.5" y2="160.3" stroke="#666666" stroke-width="1.1"/>
+      <line x1="390.8" y1="150.7" x2="388.2" y2="153.8" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="383.3" y1="143.2" x2="380.2" y2="145.8" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="378.9" y1="133.5" x2="373.7" y2="136.5" stroke="#666666" stroke-width="1.1"/>
+      <line x1="372.7" y1="124.9" x2="368.9" y2="126.2" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="369.9" y1="114.6" x2="366.0" y2="115.3" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="371.0" y1="104.0" x2="365.0" y2="104.0" stroke="#666666" stroke-width="1.1"/>
+      <line x1="369.9" y1="93.4" x2="366.0" y2="92.7" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="372.7" y1="83.1" x2="368.9" y2="81.8" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="378.9" y1="74.5" x2="373.7" y2="71.5" stroke="#666666" stroke-width="1.1"/>
+      <line x1="383.3" y1="64.8" x2="380.2" y2="62.2" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="390.8" y1="57.3" x2="388.2" y2="54.2" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="400.5" y1="52.9" x2="397.5" y2="47.7" stroke="#666666" stroke-width="1.1"/>
+      <line x1="409.1" y1="46.7" x2="407.8" y2="42.9" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="419.4" y1="43.9" x2="418.7" y2="40.0" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="430.0" y1="45.0" x2="430.0" y2="39.0" stroke="#666666" stroke-width="1.1"/>
+      <line x1="440.6" y1="43.9" x2="441.3" y2="40.0" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="450.9" y1="46.7" x2="452.2" y2="42.9" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="459.5" y1="52.9" x2="462.5" y2="47.7" stroke="#666666" stroke-width="1.1"/>
+      <line x1="469.2" y1="57.3" x2="471.8" y2="54.2" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="476.7" y1="64.8" x2="479.8" y2="62.2" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="481.1" y1="74.5" x2="486.3" y2="71.5" stroke="#666666" stroke-width="1.1"/>
+      <line x1="487.3" y1="83.1" x2="491.1" y2="81.8" stroke="#2D2D2D" stroke-width="1.1"/>
+      <line x1="490.1" y1="93.4" x2="494.0" y2="92.7" stroke="#2D2D2D" stroke-width="1.1"/>
+    </g>
+    <circle class="scanner-arc" cx="430" cy="104" r="56" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="26 326"/>
+    <circle cx="430" cy="104" r="49" stroke="#1E1E1E" stroke-width="4.5"/>
+    <circle class="ring-fill" cx="430" cy="104" r="49" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" transform="rotate(-90 430 104)"/>
+
+    <circle cx="430" cy="54" r="10" fill="#050505"/>
+    <path class="flame" d="M430 45C430 45 435 49.5 435 54C435 56.8 432.8 59 430 59C427.2 59 425 56.8 425 54C425 51.8 426.4 49.7 427.6 48.6C427.6 48.6 427.9 50.6 429.2 50.6C430.5 50.6 430 45 430 45Z" fill="#FFFFFF"/>
+
+    <text x="430" y="115" text-anchor="middle" class="sans" font-size="36" font-weight="900" fill="#FFFFFF">0</text>
+    <text x="430" y="182" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="2" fill="#FFFFFF">CURRENT STREAK</text>
+    <text x="430" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#8A8A8A">Dec 13</text>
+  </g>
+
+  <!-- Right Recessed Card -->
+  <g>
+    <rect x="594" y="42" width="246" height="148" rx="12" fill="#0B0B0B" stroke="#222222" stroke-width="1"/>
+    <text x="717" y="68" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.8" fill="#8A8A8A">LONGEST STREAK</text>
+    <text x="717" y="118" text-anchor="middle" class="sans" font-size="40" font-weight="900" fill="#FFFFFF">101</text>
+    <text x="717" y="148" text-anchor="middle" class="mono" font-size="11" fill="#B5B5B5">Aug 1, 2025 - Nov 9, 2025</text>
+    <rect x="689" y="164" width="56" height="2" rx="1" fill="#3A3A3A"/>
+  </g>
+
+  <!-- Bottom 14-Day Velocity Wave -->
+  <line x1="20" y1="208" x2="840" y2="208" stroke="#181818" stroke-width="1"/>
+  <text x="24" y="240" class="mono" font-size="10" letter-spacing="1.8" fill="#8A8A8A">14D PULSE</text>
+  <g>
+    <rect x="148" y="243" width="31" height="9" rx="2" fill="#9E9E9E">
+      <animate attributeName="height" from="0" to="9" dur="0.45s" begin="0.15s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="243" dur="0.45s" begin="0.15s" fill="freeze"/>
+    </rect>
+    <rect x="189" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.19s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.19s" fill="freeze"/>
+    </rect>
+    <rect x="230" y="240" width="31" height="12" rx="2" fill="#9E9E9E">
+      <animate attributeName="height" from="0" to="12" dur="0.45s" begin="0.23s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="240" dur="0.45s" begin="0.23s" fill="freeze"/>
+    </rect>
+    <rect x="271" y="226" width="31" height="26" rx="2" fill="#FFFFFF">
+      <animate attributeName="height" from="0" to="26" dur="0.45s" begin="0.27s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="226" dur="0.45s" begin="0.27s" fill="freeze"/>
+    </rect>
+    <rect x="312" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.31s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.31s" fill="freeze"/>
+    </rect>
+    <rect x="353" y="240" width="31" height="12" rx="2" fill="#9E9E9E">
+      <animate attributeName="height" from="0" to="12" dur="0.45s" begin="0.35s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="240" dur="0.45s" begin="0.35s" fill="freeze"/>
+    </rect>
+    <rect x="394" y="238" width="31" height="14" rx="2" fill="#9E9E9E">
+      <animate attributeName="height" from="0" to="14" dur="0.45s" begin="0.39s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="238" dur="0.45s" begin="0.39s" fill="freeze"/>
+    </rect>
+    <rect x="435" y="240" width="31" height="12" rx="2" fill="#9E9E9E">
+      <animate attributeName="height" from="0" to="12" dur="0.45s" begin="0.43s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="240" dur="0.45s" begin="0.43s" fill="freeze"/>
+    </rect>
+    <rect x="476" y="243" width="31" height="9" rx="2" fill="#9E9E9E">
+      <animate attributeName="height" from="0" to="9" dur="0.45s" begin="0.47s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="243" dur="0.45s" begin="0.47s" fill="freeze"/>
+    </rect>
+    <rect x="517" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.51s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.51s" fill="freeze"/>
+    </rect>
+    <rect x="558" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.55s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.55s" fill="freeze"/>
+    </rect>
+    <rect x="599" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.59s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.59s" fill="freeze"/>
+    </rect>
+    <rect x="640" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.63s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.63s" fill="freeze"/>
+    </rect>
+    <rect x="681" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.67s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.67s" fill="freeze"/>
+    </rect>
+    <polyline class="trend-line" points="163.5,239 204.5,245 245.5,236 286.5,222 327.5,245 368.5,236 409.5,234 450.5,236 491.5,239 532.5,245 573.5,245 614.5,245 655.5,245 696.5,245" stroke="#FFFFFF" stroke-width="1.3" stroke-opacity="0.72" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <text x="836" y="240" text-anchor="end" class="mono" font-size="10" letter-spacing="1.5" fill="#8A8A8A">GRAPHQL SYNC</text>
+</svg>

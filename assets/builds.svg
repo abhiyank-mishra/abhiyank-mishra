@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="216" viewBox="0 0 860 216" fill="none">
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+    .live-dot { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+
+  <rect x="1" y="1" width="858" height="214" rx="14" fill="#050505" stroke="#242424" stroke-width="1.2"/>
+  <text x="24" y="29" class="mono" font-size="10.5" letter-spacing="2" fill="#B5B5B5">FLAGSHIP INDEX // SELECTED PRODUCTS ON ABHIYANK.IN</text>
+  <text x="836" y="29" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.4" fill="#A3A3A3">EXPLORE ALL ↗</text>
+  <line x1="24" y1="43" x2="836" y2="43" stroke="#1B1B1B" stroke-width="1"/>
+
+  <!-- Row 1 Left: Jessica AI -->
+  <g transform="translate(24, 56)">
+    <rect x="0" y="0" width="396" height="66" rx="10" fill="#0B0B0B" stroke="#222222" stroke-width="1"/>
+    <circle class="live-dot" cx="18" cy="22" r="3" fill="#FFFFFF"/>
+    <text x="30" y="26" class="sans" font-size="15" font-weight="700" fill="#FFFFFF">Jessica AI</text>
+    <text x="380" y="25" text-anchor="end" class="mono" font-size="10" fill="#8A8A8A">VOICE / AI</text>
+    <text x="18" y="48" class="sans" font-size="12" fill="#A3A3A3">Emotional intelligence voice assistant &amp; conversational engine.</text>
+  </g>
+
+  <!-- Row 1 Right: Muse -->
+  <g transform="translate(440, 56)">
+    <rect x="0" y="0" width="396" height="66" rx="10" fill="#0B0B0B" stroke="#222222" stroke-width="1"/>
+    <circle class="live-dot" cx="18" cy="22" r="3" fill="#FFFFFF"/>
+    <text x="30" y="26" class="sans" font-size="15" font-weight="700" fill="#FFFFFF">Muse</text>
+    <text x="380" y="25" text-anchor="end" class="mono" font-size="10" fill="#8A8A8A">MEDIA / APP</text>
+    <text x="18" y="48" class="sans" font-size="12" fill="#A3A3A3">High-craft music streaming platform built for speed &amp; clarity.</text>
+  </g>
+
+  <!-- Row 2 Left: WebArc -->
+  <g transform="translate(24, 132)">
+    <rect x="0" y="0" width="396" height="66" rx="10" fill="#0B0B0B" stroke="#222222" stroke-width="1"/>
+    <circle cx="18" cy="22" r="3" fill="#8A8A8A"/>
+    <text x="30" y="26" class="sans" font-size="15" font-weight="700" fill="#FFFFFF">WebArc Hospital</text>
+    <text x="380" y="25" text-anchor="end" class="mono" font-size="10" fill="#8A8A8A">FULL-STACK</text>
+    <text x="18" y="48" class="sans" font-size="12" fill="#A3A3A3">End-to-end clinical management &amp; patient workflow suite.</text>
+  </g>
+
+  <!-- Row 2 Right: Tools Hub & GLA Exchange -->
+  <g transform="translate(440, 132)">
+    <rect x="0" y="0" width="396" height="66" rx="10" fill="#0B0B0B" stroke="#222222" stroke-width="1"/>
+    <circle cx="18" cy="22" r="3" fill="#8A8A8A"/>
+    <text x="30" y="26" class="sans" font-size="15" font-weight="700" fill="#FFFFFF">Tools Hub &amp; GLA Exchange</text>
+    <text x="380" y="25" text-anchor="end" class="mono" font-size="10" fill="#8A8A8A">UTILITY / WEB</text>
+    <text x="18" y="48" class="sans" font-size="12" fill="#A3A3A3">Developer micro-utilities &amp; peer-to-peer campus marketplace.</text>
+  </g>
+</svg>

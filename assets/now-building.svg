@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="176" viewBox="0 0 860 176" fill="none">
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+    .ecg {
+      stroke-dasharray: 280;
+      animation: drawEcg 3.2s linear infinite;
+    }
+    .cursor {
+      fill: #FFFFFF;
+      animation: blink 1s step-end infinite;
+    }
+    .dot-live {
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes drawEcg {
+      0%   { stroke-dashoffset: 280; }
+      100% { stroke-dashoffset: -280; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.3; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="858" height="174" rx="14" fill="#050505" stroke="#242424" stroke-width="1.2"/>
+
+  <!-- Top Telemetry Header -->
+  <circle class="dot-live" cx="26" cy="28" r="3.5" fill="#FFFFFF"/>
+  <text x="38" y="32" class="mono" font-size="11" letter-spacing="2" fill="#B5B5B5">TELEMETRY // SYSTEM MANIFESTO</text>
+  <text x="832" y="32" text-anchor="end" class="mono" font-size="11" letter-spacing="1.6" fill="#737373">GLA UNIVERSITY · MATHURA, IN</text>
+
+  <line x1="22" y1="48" x2="838" y2="48" stroke="#1B1B1B" stroke-width="1"/>
+
+  <!-- Left: Key-Value Architecture Spec -->
+  <text x="26" y="78" class="mono" font-size="12.5" fill="#8A8A8A">CURRENT_FOCUS  <tspan fill="#4D4D4D">::</tspan>  <tspan fill="#FFFFFF" font-weight="600">AI Agents, Voice UX &amp; Desktop Systems</tspan></text>
+  <text x="26" y="104" class="mono" font-size="12.5" fill="#8A8A8A">DESIGN_RULE    <tspan fill="#4D4D4D">::</tspan>  <tspan fill="#D4D4D4">Monochrome precision, high contrast, zero clutter</tspan></text>
+  <text x="26" y="130" class="mono" font-size="12.5" fill="#8A8A8A">MANIFESTO      <tspan fill="#4D4D4D">::</tspan>  <tspan fill="#FFFFFF">"Ship clean interfaces. Automate everything else."</tspan></text>
+  <rect class="cursor" x="520" y="118" width="3" height="14" rx="1"/>
+
+  <!-- Right: Animated Oscilloscope Heartbeat Box -->
+  <g transform="translate(620, 62)">
+    <rect x="0" y="0" width="214" height="92" rx="10" fill="#0A0A0A" stroke="#222222" stroke-width="1"/>
+    <text x="14" y="20" class="mono" font-size="9.5" letter-spacing="1.5" fill="#737373">HEARTBEAT // 60HZ</text>
+    <line x1="14" y1="54" x2="200" y2="54" stroke="#181818" stroke-width="1"/>
+    <path d="M14 54 H58 L68 38 L78 72 L88 28 L98 66 L106 54 H200" stroke="#262626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="ecg" d="M14 54 H58 L68 38 L78 72 L88 28 L98 66 L106 54 H200" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="14" y="81" class="mono" font-size="9.5" fill="#8A8A8A">UPTIME: 99.9%</text>
+    <text x="200" y="81" text-anchor="end" class="mono" font-size="9.5" fill="#FFFFFF">ACTIVE</text>
+  </g>
+</svg>

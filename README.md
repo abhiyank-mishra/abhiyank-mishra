@@ -1,60 +1,84 @@
-<p align="center"><a href="https://abhiyank.in"><img width="80%" alt="Hello, I'm Abhiyank. I do open source!" src="./assets/header.png" /></a></p>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Full-stack%20web%20and%20app%20developer;Experienced%20UI%2FUX%20Designer;3%2B%20years%20of%20coding%20experience;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" /></a>
-</p>
-<div align="center">
-
-## 🚀 About Me
-
-I'm Abhiyank, a passionate developer from India. I love building full-stack web applications and exploring new technologies. I specialize in the MERN stack and Next.js, creating seamless user experiences. When I'm not coding, you can find me designing UIs or learning about the latest tech trends.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=abhiyank-mishra&theme=radical&hide_border=true&background=0D1117&ring=F75C7E&fire=F75C7E&currStreakLabel=F75C7E&t=1" alt="Abhiyank's Streak" />
+  <a href="https://abhiyank.in">
+    <img width="100%" src="./assets/hero.svg" alt="Abhiyank Mishra — AI Developer & Full-Stack Engineer" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhiyank-mishra&label=Profile%20Views&color=f75c7e&style=flat-circle" alt="Abhiyank's Profile Views" />
+  <a href="https://abhiyank.in"><img src="./assets/btn-web.svg" alt="abhiyank.in" /></a>
+  <a href="https://www.linkedin.com/in/abhiyank-mishra-guru/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/Abhiyank_"><img src="./assets/btn-x.svg" alt="X / Twitter" /></a>
+  <img src="https://komarev.com/ghpvc/?username=abhiyank-mishra&label=VIEWS&color=0A0A0A&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-## 🛠️ Global Tech Stack
+### `01` — Architecture & Craft
 
-### Languages
-<a href="https://abhiyank.in">![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)</a>
-<a href="https://abhiyank.in">![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)</a>
-<a href="https://abhiyank.in">![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)</a>
-<a href="https://abhiyank.in">![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)</a>
-<a href="https://abhiyank.in">![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)</a>
-
-### Frontend
-<a href="https://abhiyank.in">![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)</a>
-<a href="https://abhiyank.in">![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)</a>
-<a href="https://abhiyank.in">![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)</a>
-
-### Backend & Cloud
-<a href="https://abhiyank.in">![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)</a>
-<a href="https://abhiyank.in">![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)</a>
-<a href="https://abhiyank.in">![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)</a>
-
-### Tools
-<a href="https://abhiyank.in">![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)</a>
-<a href="https://abhiyank.in">![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)</a>
-<a href="https://abhiyank.in">![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)</a>
-
-</div>
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhiyank-mishra-guru/"><img width="32px" alt="LinkedIn" title="LinkedIn" src="https://i.imgur.com/yRpa1dQ.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://twitter.com/Abhiyank_"><img width="32px" alt="Twitter" title="Twitter" src="https://i.imgur.com/AixJgnm.png"/></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://abhiyank.in"><img width="32px" alt="Portfolio" title="Portfolio" src="https://i.imgur.com/mVm29vK.png"></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-
+  <img width="100%" src="./assets/focus.svg" alt="AI Systems, Full-Stack & Interface Craft" />
 </p>
 
+<p align="center">
+  <img width="100%" src="./assets/now-building.svg" alt="System Telemetry & Engineering Manifesto" />
+</p>
+
+---
+
+### `02` — Live Telemetry & Streak
+
+<p align="center">
+  <img width="100%" src="./assets/streak.svg" alt="Abhiyank's Dynamic Animated Streak Chronograph" />
+</p>
+
+<p align="center">
+  <img width="100%" src="./assets/stats.svg" alt="Abhiyank's GitHub System Metrics & Language DNA" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhiyank-mishra/abhiyank-mishra/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhiyank-mishra/abhiyank-mishra/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/abhiyank-mishra/abhiyank-mishra/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+---
+
+### `03` — Tech Matrix
+
+<p align="center">
+  <img width="100%" src="./assets/stack.svg" alt="Abhiyank's Architecture Tech Matrix" />
+</p>
+
+---
+
+### `04` — Flagship Index & Selected Repositories
+
+<p align="center">
+  <a href="https://abhiyank.in">
+    <img width="100%" src="./assets/builds.svg" alt="Flagship Products — Jessica AI, Muse, WebArc, Tools Hub" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/abhiyank-mishra/Friday">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhiyank-mishra&repo=Friday&hide_border=false&bg_color=050505&border_color=222222&title_color=FFFFFF&icon_color=FFFFFF&text_color=A3A3A3" alt="Friday" />
+  </a>
+  <a href="https://github.com/abhiyank-mishra/whatsapp-to-n8n">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhiyank-mishra&repo=whatsapp-to-n8n&hide_border=false&bg_color=050505&border_color=222222&title_color=FFFFFF&icon_color=FFFFFF&text_color=A3A3A3" alt="whatsapp-to-n8n" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/abhiyank-mishra/pizza_store">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhiyank-mishra&repo=pizza_store&hide_border=false&bg_color=050505&border_color=222222&title_color=FFFFFF&icon_color=FFFFFF&text_color=A3A3A3" alt="pizza_store" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://abhiyank.in">
+    <img width="100%" src="./assets/footer.svg" alt="Abhiyank Footer — Let's Build Something Uncommon" />
+  </a>
+</p>
