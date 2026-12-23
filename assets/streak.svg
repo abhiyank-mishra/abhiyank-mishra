@@ -7,7 +7,7 @@
     .scanner-arc { transform-origin: 430px 104px; animation: spin 6s linear infinite; }
     .ring-fill {
       stroke-dasharray: 308;
-      stroke-dashoffset: 253;
+      stroke-dashoffset: 259;
       animation: drawArc 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
     .trend-line {
@@ -20,7 +20,7 @@
     @keyframes spin { to { transform: rotate(360deg); } }
     @keyframes drawArc {
       from { stroke-dashoffset: 308; }
-      to   { stroke-dashoffset: 253; }
+      to   { stroke-dashoffset: 259; }
     }
     @keyframes drawTrend {
       from { stroke-dashoffset: 820; }
@@ -92,9 +92,9 @@
     <circle cx="430" cy="54" r="10" fill="#050505"/>
     <path class="flame" d="M430 45C430 45 435 49.5 435 54C435 56.8 432.8 59 430 59C427.2 59 425 56.8 425 54C425 51.8 426.4 49.7 427.6 48.6C427.6 48.6 427.9 50.6 429.2 50.6C430.5 50.6 430 45 430 45Z" fill="#FFFFFF"/>
 
-    <text x="430" y="115" text-anchor="middle" class="sans" font-size="36" font-weight="900" fill="#FFFFFF">1</text>
+    <text x="430" y="115" text-anchor="middle" class="sans" font-size="36" font-weight="900" fill="#FFFFFF">0</text>
     <text x="430" y="182" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="2" fill="#FFFFFF">CURRENT STREAK</text>
-    <text x="430" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#8A8A8A">Dec 21</text>
+    <text x="430" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#8A8A8A">Dec 23</text>
   </g>
 
   <!-- Right Recessed Card -->
@@ -122,13 +122,13 @@
       <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.23s" fill="freeze"/>
       <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.23s" fill="freeze"/>
     </rect>
-    <rect x="271" y="249" width="31" height="3" rx="2" fill="#242424">
-      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.27s" fill="freeze"/>
-      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.27s" fill="freeze"/>
+    <rect x="271" y="246" width="31" height="6" rx="2" fill="#9E9E9E">
+      <animate attributeName="height" from="0" to="6" dur="0.45s" begin="0.27s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="246" dur="0.45s" begin="0.27s" fill="freeze"/>
     </rect>
-    <rect x="312" y="246" width="31" height="6" rx="2" fill="#9E9E9E">
-      <animate attributeName="height" from="0" to="6" dur="0.45s" begin="0.31s" fill="freeze"/>
-      <animate attributeName="y" from="252" to="246" dur="0.45s" begin="0.31s" fill="freeze"/>
+    <rect x="312" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.31s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.31s" fill="freeze"/>
     </rect>
     <rect x="353" y="249" width="31" height="3" rx="2" fill="#242424">
       <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.35s" fill="freeze"/>
@@ -142,31 +142,31 @@
       <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.43s" fill="freeze"/>
       <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.43s" fill="freeze"/>
     </rect>
-    <rect x="476" y="249" width="31" height="3" rx="2" fill="#242424">
-      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.47s" fill="freeze"/>
-      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.47s" fill="freeze"/>
+    <rect x="476" y="246" width="31" height="6" rx="2" fill="#9E9E9E">
+      <animate attributeName="height" from="0" to="6" dur="0.45s" begin="0.47s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="246" dur="0.45s" begin="0.47s" fill="freeze"/>
     </rect>
-    <rect x="517" y="246" width="31" height="6" rx="2" fill="#9E9E9E">
-      <animate attributeName="height" from="0" to="6" dur="0.45s" begin="0.51s" fill="freeze"/>
-      <animate attributeName="y" from="252" to="246" dur="0.45s" begin="0.51s" fill="freeze"/>
+    <rect x="517" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.51s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.51s" fill="freeze"/>
     </rect>
     <rect x="558" y="249" width="31" height="3" rx="2" fill="#242424">
       <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.55s" fill="freeze"/>
       <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.55s" fill="freeze"/>
     </rect>
-    <rect x="599" y="249" width="31" height="3" rx="2" fill="#242424">
-      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.59s" fill="freeze"/>
-      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.59s" fill="freeze"/>
+    <rect x="599" y="226" width="31" height="26" rx="2" fill="#FFFFFF">
+      <animate attributeName="height" from="0" to="26" dur="0.45s" begin="0.59s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="226" dur="0.45s" begin="0.59s" fill="freeze"/>
     </rect>
-    <rect x="640" y="226" width="31" height="26" rx="2" fill="#FFFFFF">
-      <animate attributeName="height" from="0" to="26" dur="0.45s" begin="0.63s" fill="freeze"/>
-      <animate attributeName="y" from="252" to="226" dur="0.45s" begin="0.63s" fill="freeze"/>
+    <rect x="640" y="249" width="31" height="3" rx="2" fill="#242424">
+      <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.63s" fill="freeze"/>
+      <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.63s" fill="freeze"/>
     </rect>
     <rect x="681" y="249" width="31" height="3" rx="2" fill="#242424">
       <animate attributeName="height" from="0" to="3" dur="0.45s" begin="0.67s" fill="freeze"/>
       <animate attributeName="y" from="252" to="249" dur="0.45s" begin="0.67s" fill="freeze"/>
     </rect>
-    <polyline class="trend-line" points="163.5,245 204.5,245 245.5,245 286.5,245 327.5,242 368.5,245 409.5,245 450.5,245 491.5,245 532.5,242 573.5,245 614.5,245 655.5,222 696.5,245" stroke="#FFFFFF" stroke-width="1.3" stroke-opacity="0.72" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <polyline class="trend-line" points="163.5,245 204.5,245 245.5,245 286.5,242 327.5,245 368.5,245 409.5,245 450.5,245 491.5,242 532.5,245 573.5,245 614.5,222 655.5,245 696.5,245" stroke="#FFFFFF" stroke-width="1.3" stroke-opacity="0.72" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   </g>
   <text x="836" y="240" text-anchor="end" class="mono" font-size="10" letter-spacing="1.5" fill="#8A8A8A">GRAPHQL SYNC</text>
 </svg>
